@@ -59,6 +59,6 @@ Hooks see one tool call at a time. They can't judge whether a refactor is right 
 
 ## Video
 
-The full walkthrough, including all 7 tests on the real repo: https://youtu.be/8Q9tDN-m2tE (public from 30 Dec 2026)
+The full walkthrough, including all 7 tests on the real repo: https://youtu.be/wKPKJ9m6ZYY (public from 30 Dec 2026)
 
 MIT licence. Not affiliated with Bluesky or Anthropic.
